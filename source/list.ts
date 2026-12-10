@@ -1671,6 +1671,12 @@ const rawList: RawEntry[] = [
 		github: 'arthurk/pyll',
 	},
 	{
+		name: 'PzzaDocs',
+		github: 'pzzaworks/pzza-docs',
+		website: 'https://docs.pzza.works',
+		is: 'static site generator',
+	},
+	{
 		name: 'Qgoda',
 		github: 'gflohr/qgoda',
 		is: 'static site generator',
